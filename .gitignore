@@ -1,0 +1,4 @@
+node_modules/
+data/expenses.json
+notes.md
+.DS_Store

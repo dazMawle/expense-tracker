@@ -1,0 +1,10 @@
+---
+description: Append finished work to this project's WORKLOG.md
+alwaysApply: true
+---
+
+# Work log
+
+When a task in this repo is finished, add one line under today's date at the top of `WORKLOG.md`. Create the date heading if it is missing. Format: `- what changed`.
+
+Do not read the rest of the file unless asked what was done. Do not log questions, failed attempts, or files that did not change.
